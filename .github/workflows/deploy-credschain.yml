@@ -6,8 +6,8 @@ on:
 
 jobs:
   deploy:
-    name: Build & Deploy CredsChain to Droplet
-    runs-on: [self-hosted, Linux, X64, idenvault-frontend]
+    name: Build & Deploy CredsChain to Pi
+    runs-on: [self-hosted, Linux, ARM64, idenvault-frontend]
 
     steps:
       - name: Checkout code
